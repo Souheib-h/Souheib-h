@@ -32,8 +32,8 @@ Aussi en production : migration Microsoft 365 vers Infomaniak kSuite (DNS, DKIM/
 |--------|-------|------|
 | [K3s-lab-monitoring](https://github.com/Souheib-h/K3s-lab-monitoring) | Zabbix · Wazuh · Prometheus · Grafana · Loki · Alloy · OPNsense · Ansible | ✅ Opérationnel (13 VMs) |
 | [Bastion-lab](https://github.com/Souheib-h/Bastion-lab) | SSH · ProxyJump · fail2ban · OPNsense · Wazuh | ✅ Terminé |
-| Cluster K8s HA | kubeadm · Calico · k9s · Kubernetes 1.35 | ✅ Opérationnel |
-| Kvm-headless | Debian 13 · debootstrap · KVM/libvirt · Cockpit | ✅ Hôte de virtualisation sans écran, administré en SSH par clé depuis une clé USB Arch chiffrée |
+| Cluster kubeadm | kubeadm · Calico · k9s · Kubernetes 1.35 | 📝 Successeur de K3s-lab, monté avec la doc officielle Kubernetes : pas de doc à part |
+| Kvm-headless | Debian 13 · KVM/libvirt · Cockpit | 📝 Mon « Proxmox fait maison » : hôte de virtualisation sans écran, géré via Cockpit et SSH par clé. Non documenté |
 | [Packet-Analysis-Lab](https://github.com/Souheib-h/Packet-Analysis-Lab) | PnetLab · Wireshark · tcpdump | ⏸️ En pause (phases 1 à 3 terminées) |
 | [K3s-lab](https://github.com/Souheib-h/K3s-lab) | K3s HA (3 servers + 3 agents) · PostgreSQL · HAProxy | 📦 Archivé (remplacé par le cluster kubeadm) |
 
