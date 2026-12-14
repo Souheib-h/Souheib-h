@@ -2,12 +2,12 @@
 
 **Administrateur systèmes et sécurité | Blue Team | Sécurité réseau**
 
-Je travaille chez Hedal Consulting, à Djibouti : IAM Keycloak et serveur mail Stalwart sur Proxmox, migration de la messagerie vers Infomaniak kSuite, offre de cloud souverain.  
+Je travaille sur l'IAM (Keycloak), la messagerie (serveur Stalwart sur Proxmox, migration vers Infomaniak kSuite) et une offre de cloud souverain.  
 À côté, je monte des labs d'infrastructure sécurisée sur mon propre matériel : clusters Kubernetes en haute disponibilité, bastion SSH, stack NOC/SOC automatisée, et un poste entièrement chiffré.
 
 ---
 
-## 💼 Hedal Consulting : production
+## 💼 En production
 
 | Projet | Stack | Description |
 |--------|-------|-------------|
